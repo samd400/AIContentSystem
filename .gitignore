@@ -1,0 +1,52 @@
+# Credentials & Secrets - NEVER COMMIT
+.env
+client_secret.json
+token.pickle
+*.pickle
+
+# Storage output (generated files)
+storage/scripts/
+storage/audio/
+storage/video/
+storage/subtitles/
+storage/thumbnails/
+storage/analytics/
+
+# Temp files
+temp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Qodo
+.qodo/
+
+# Logs
+*.log
+logs/
+
+# Misc
+New Text Document.txt
